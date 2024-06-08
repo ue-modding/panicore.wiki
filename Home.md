@@ -14,6 +14,8 @@ Please feel free to contribute to anything you think should be improved!
 
 ## Relevant links
 
+- [Panicore Modding Discord](https://discord.gg/5sPBzystfr)
+- [ZTEK Studios Discord](https://discord.gg/panicore)
 - [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS), is heavily used with the [unreal_shimloader](https://thunderstore.io/c/panicore/p/Thunderstore/unreal_shimloader/) package to make Panicore mods possible. 
 - [Panicore community in Thunderstore](https://thunderstore.io/c/panicore/) is a place where mods are distributed and downloaded from. Go browse what is available!
 - [Thunderstore Mod Manager](https://www.overwolf.com/app/Thunderstore-Thunderstore_Mod_Manager) and [r2modman](https://thunderstore.io/package/ebkr/r2modman/) are mod managers that are used to easily install and manage installed Panicore mods.
