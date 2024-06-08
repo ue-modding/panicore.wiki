@@ -27,8 +27,11 @@
 
 ![image](https://github.com/ue-modding/panicore/assets/34424527/94a8ca7a-0739-4804-a172-d16ae95dca73)
 
-## Using a mod
-1. Go in game and host a game as usually, but wait few seconds for the "Players" slider to update. (Try to drag it and the maximum amount should be 100)
+## Using a mod (example with MorePlayers)
+1. When game opens, go to the game hosting menu, wait few seconds for the "Players" slider to update. (Try to drag it and the maximum amount should be 100)
+
+![image](https://github.com/ue-modding/panicore/assets/34424527/bc2abb62-98ae-43f0-95d4-c9e07cf72f60)
+
 2. Play the game
 
 ## When in trouble
