@@ -32,7 +32,7 @@ The programs listed below are required.
 # <a id="fmodel_setup"> </a> Setting FModel up
 We will start using FModel. FModel is used to access the Models and Textures of Unreal Engine Games.  
 Start by launching FModel. Following Window should appear:  
-![image](https://github.com/user-attachments/assets/49a2bbc8-d7a6-48e7-8460-e50ab85bb288)
+![image](https://github.com/user-attachments/assets/49a2bbc8-d7a6-48e7-8460-e50ab85bb288)  
 A random game installed on your system might get detected, unfortunately FModel does not autodetect Panicore, meaning we will have to find it manually.  
 - Click on the 3 dots located next to the Directory row and a folder selection window should appear.  
 - Be sure to know where you installed Steam, if you did not set a custom path it should be within the Drive you installed Windows on.  
